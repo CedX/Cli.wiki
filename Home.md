@@ -1,9 +1,12 @@
 Command line interface of [Cédric Belin](https://belin.io), full stack developer,
-implemented in [C#](https://learn.microsoft.com/en-us/dotnet/csharp).
+implemented in [PowerShell](https://learn.microsoft.com/en-us/powershell).
 
 ## Quick start
-Download and run the latest installer of **Belin.io CLI** from the GitHub releases:  
-[https://github.com/cedx/cli/releases/latest](https://github.com/cedx/cli/releases/latest)
+Install the latest version of **Cédric Belin's CLI** with [PSResourceGet](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.psresourceget) package manager:
+
+```shell
+Install-PSResource Cli
+```
 
 ## Usage
 Sorry, there is nothing to see here for the moment.
